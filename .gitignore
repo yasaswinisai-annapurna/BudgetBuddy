@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+.vscode/
+.idea/
+.DS_Store
+
+# Personal financial data
+data/expenses.csv
+data/budget.csv
+data/budget_plan.json
+data/savings_goals.json
